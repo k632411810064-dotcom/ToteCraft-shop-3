@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tote Craft</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f7f3ee;
+font-size:18px;
+color:#333;
+}
+
+header{
+background:#d8c3a5;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-size:20px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:black;
+}
+
+.hero{
+text-align:center;
+padding:70px 20px;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero p{
+font-size:22px;
+max-width:800px;
+margin:auto;
+margin-top:20px;
+}
+
+.section{
+padding:60px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+.section h2{
+text-align:center;
+font-size:36px;
+margin-bottom:40px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+padding:20px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+font-size:22px;
+font-weight:bold;
+margin-top:10px;
+color:#8b5e3c;
+}
+
+button{
+background:#8b5e3c;
+color:white;
+border:none;
+padding:12px 20px;
+font-size:18px;
+border-radius:6px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#6b4429;
+}
+
+.detail{
+display:none;
+background:#fff;
+padding:30px;
+margin-top:40px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#d8c3a5;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+</style>
+
+<script>
+
+function showProduct(name,size,price,desc){
+
+document.getElementById("detail").style.display="block"
+
+document.getElementById("pname").innerText=name
+document.getElementById("psize").innerText=size
+document.getElementById("pprice").innerText=price
+document.getElementById("pdesc").innerText=desc
+
+window.location="#detail"
+
+}
+
+</script>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">Tote Craft</div>
+
+<nav>
+
+<a href="#home">Trang chủ</a>
+<a href="#products">Sản phẩm</a>
+<a href="#contact">Liên hệ</a>
+
+</nav>
+
+</header>
+
+
+<section class="hero" id="home">
+
+<h1>Carry Your Style Everywhere</h1>
+
+<p>
+
+Tote Craft chuyên cung cấp các mẫu túi tote canvas thiết kế theo yêu cầu dành cho giới trẻ. 
+Khách hàng có thể lựa chọn các mẫu có sẵn hoặc gửi ý tưởng riêng để tạo ra chiếc túi tote mang phong cách cá nhân. 
+Sản phẩm được làm từ vải canvas bền chắc, phù hợp sử dụng hằng ngày như đi học, đi làm hoặc đi chơi.
+
+</p>
+
+</section>
+
+
+<section class="section" id="products">
+
+<h2>Sản phẩm nổi bật</h2>
+
+<div class="products">
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990">
+
+<h3>Tote Minimal</h3>
+
+<p>Size 30x35cm</p>
+
+<div class="price">119.000đ</div>
+
+<button onclick="showProduct(
+'Tote Minimal',
+'30x35cm',
+'119.000đ',
+'Túi tote canvas phong cách tối giản. Chất liệu vải canvas 12-14oz bền chắc, quai dài 25-30cm. Phù hợp mang sách vở, laptop hoặc đồ dùng cá nhân khi đi học và đi làm.'
+)">Mua ngay</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1591561954557-26941169b49e">
+
+<h3>Tote Cute</h3>
+
+<p>Size 35x40cm</p>
+
+<div class="price">139.000đ</div>
+
+<button onclick="showProduct(
+'Tote Cute',
+'35x40cm',
+'139.000đ',
+'Túi tote thiết kế phong cách dễ thương với các họa tiết minh họa như động vật, hoa lá hoặc typography. Dung tích lớn phù hợp mang nhiều đồ khi đi học hoặc đi chơi.'
+)">Mua ngay</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1600857062241-98e5dba7f214">
+
+<h3>Tote Custom</h3>
+
+<p>Thiết kế theo yêu cầu</p>
+
+<div class="price">159.000đ+</div>
+
+<button onclick="showProduct(
+'Tote Custom',
+'Custom size',
+'159.000đ+',
+'Khách hàng có thể gửi hình ảnh, logo hoặc ý tưởng riêng để thiết kế túi tote độc quyền. Tote Craft sẽ hỗ trợ thiết kế và in ấn theo yêu cầu.'
+)">Đặt thiết kế</button>
+
+</div>
+
+
+</div>
+
+
+<div id="detail" class="detail">
+
+<h2 id="pname"></h2>
+
+<p><b>Kích thước:</b> <span id="psize"></span></p>
+
+<p><b>Giá:</b> <span id="pprice"></span></p>
+
+<p id="pdesc"></p>
+
+</div>
+
+
+</section>
+
+
+<section class="section" id="contact">
+
+<h2>Liên hệ đặt hàng</h2>
+
+<p style="text-align:center">
+
+Email: k63.2411810064@ftu.edu.vn  
+<br>
+Phone: 0368453839
+
+</p>
+
+</section>
+
+
+<footer>
+
+<p><b>Tote Craft</b></p>
+
+<p>Carry Your Style Everywhere</p>
+
+</footer>
+
+
+</body>
+</html>
